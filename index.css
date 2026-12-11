@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-obsidian: #060505;
+  --bg-charcoal: #110d0c;
+  --bg-burgundy: #1e0805;
+  --accent-orange: #ff5e14;
+  --accent-amber: #ffb347;
+  --accent-crimson: #d92d1c;
+}
+
+html {
+  background-color: #060505;
+  color: #f8f6f4;
+  scroll-behavior: auto; /* Lenis handles smooth scrolling */
+  overflow-x: clip;
+}
+
+body {
+  background-color: #060505;
+  color: #f8f6f4;
+  overflow-x: clip;
+  font-family: 'Plus Jakarta Sans', Inter, system-ui, sans-serif;
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #060505;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 94, 20, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 94, 20, 0.7);
+}
+
+/* Subtle film grain overlay */
+.noise-overlay {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Premium dark glassmorphism surface */
+.glass-panel {
+  background: linear-gradient(
+    145deg,
+    rgba(28, 18, 15, 0.68) 0%,
+    rgba(12, 9, 9, 0.82) 100%
+  );
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.08),
+    0 20px 50px rgba(0, 0, 0, 0.55);
+}
+
+.glass-panel-warm {
+  background: linear-gradient(
+    135deg,
+    rgba(68, 28, 14, 0.36) 0%,
+    rgba(20, 11, 9, 0.74) 55%,
+    rgba(10, 8, 8, 0.88) 100%
+  );
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 138, 71, 0.18);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 190, 140, 0.14),
+    0 24px 60px rgba(0, 0, 0, 0.55);
+}
+
+.ember-text-gradient {
+  background: linear-gradient(135deg, #ffffff 0%, #ffd2b3 45%, #ff6a1f 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Hide custom cursor on touch/coarse devices */
+@media (pointer: coarse) {
+  .custom-cursor-layer {
+    display: none !important;
+  }
+}
+
+/* Prevent accidental horizontal scroll on mobile */
+#root {
+  overflow-x: clip;
+  min-height: 100vh;
+}

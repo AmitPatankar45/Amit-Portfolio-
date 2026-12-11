@@ -1,0 +1,350 @@
+export const PORTFOLIO_DATA = {
+  brand: {
+    name: 'amit.',
+    fullName: 'Amit Patankar',
+    greetingName: 'Amit',
+    role: 'Full Stack Developer',
+    department: 'Software Development & IT',
+    qualification: "Bachelor's Degree in Engineering",
+    experienceYears: '1.6 Years',
+    tagline:
+      'Results-driven Full Stack Developer with 1.6 years of experience building scalable CRM, ERP, and customized web applications with MERN Stack, Next.js & REST APIs.',
+    availability: 'Available for Work',
+    location: 'India • Software Development & IT',
+    email: 'amit.patankar@devportfolio.in',
+    resumeFilename: 'Amit_Patankar_Full_Stack_Developer_Resume.txt',
+  },
+
+  heroTestimonial: {
+    quote:
+      'Committed to writing clean, efficient, and maintainable code while delivering scalable CRM, ERP, and high-performance full-stack applications.',
+    author: 'Amit Patankar',
+    role: 'Full Stack Developer · Rajyug Software Solutions',
+    initials: 'AP',
+  },
+
+  navLinks: [
+    { id: 'home', label: 'Home' },
+    { id: 'skills', label: 'Skills' },
+    { id: 'work', label: 'Work' },
+    { id: 'contact', label: 'Contact' },
+  ],
+
+  about: {
+    heading: 'Beyond Just Writing Code.',
+    lead: 'Dedicated Full Stack Developer with 1.6 years of hands-on experience in designing, developing, and maintaining responsive, scalable, and user-friendly web applications using MERN Stack, Next.js, and REST APIs.',
+    paragraphs: [
+      "Holding a Bachelor's Degree in Engineering, I specialize in end-to-end website development, CRM and ERP software solutions, interactive admin dashboards, database operations, and application deployment at Rajyug Software Solutions.",
+      'I have built customized business solutions across diverse sectors while maintaining strong problem-solving skills, logical thinking, adaptability, and effective client communication.',
+      "Beyond the screen, I'm an avid traveler and trekker who loves exploring new places and mountain trails—my latest adventure was an unforgettable trek through Himachal Pradesh.",
+    ],
+    travel: {
+      title: 'Traveler & Trekker',
+      lastTrip: 'Himachal Pradesh',
+      description:
+        'Always up for exploring new places, mountain trails, and offbeat routes—my last trip took me into the scenic valleys and peaks of Himachal Pradesh.',
+    },
+    strengths: [
+      'Problem Solving',
+      'Logical Thinking',
+      'Quick Learning',
+      'Adaptability',
+      'Communication',
+      'Teamwork',
+      'Creativity',
+      'Time Management',
+      'Attention to Detail',
+    ],
+    industries: [
+      'Information Technology',
+      'Financial Services & FinTech',
+      'E-commerce',
+      'Education & E-learning',
+      'Photography',
+      'Human Resource Management',
+      'Transportation',
+      'Business Management Solutions',
+    ],
+    languages: ['English', 'Hindi', 'Marathi'],
+    pillars: [
+      {
+        title: 'Areas of Expertise',
+        description:
+          'MERN Stack & Full Stack Development, CRM & ERP Software, Admin Dashboards, Responsive Web Design, RESTful API Integration, Database Handling & Deployment.',
+        icon: 'Cpu',
+      },
+      {
+        title: 'Core Strengths',
+        description:
+          'Strong Problem-Solving Skills, Logical Thinking, Quick Learning, Adaptability, Effective Communication, Teamwork, Creativity & Attention to Detail.',
+        icon: 'Sparkles',
+      },
+      {
+        title: 'Professional Interests',
+        description:
+          'Full Stack Development, Artificial Intelligence, Process Automation, SaaS Applications, UI/UX Design, Digital Marketing, Freelancing & Entrepreneurship.',
+        icon: 'Compass',
+      },
+    ],
+    stats: [
+      { label: 'Years Experience', value: 1.6, decimals: 1, suffix: ' Yrs' },
+      { label: 'Key Technologies', value: 17, decimals: 0, suffix: '+' },
+      { label: 'Industries Served', value: 8, decimals: 0, suffix: '+' },
+    ],
+  },
+
+  skillCategories: [
+    { id: 'all', label: 'All Stack' },
+    { id: 'Frontend', label: 'Frontend' },
+    { id: 'Backend', label: 'Backend' },
+    { id: 'Database', label: 'Database' },
+    { id: 'Tools', label: 'Tools' },
+  ],
+
+  skills: [
+    // Frontend
+    {
+      name: 'HTML5',
+      category: 'Frontend',
+      level: 'Semantic Markup',
+      code: '05',
+      color: '#e34f26',
+      summary: 'Clean semantic document structure, accessibility standards, and SEO-friendly markup.',
+    },
+    {
+      name: 'CSS3',
+      category: 'Frontend',
+      level: 'Responsive Styling',
+      code: 'CSS',
+      color: '#2965f1',
+      summary: 'Modern responsive layouts, flexbox/grid systems, and smooth visual transitions.',
+    },
+    {
+      name: 'JavaScript',
+      category: 'Frontend',
+      level: 'Core ES6+',
+      code: 'JS',
+      color: '#f7df1e',
+      summary: 'Asynchronous data workflows, DOM orchestration, and scalable frontend logic.',
+    },
+    {
+      name: 'TypeScript',
+      category: 'Frontend',
+      level: 'Type-Safe JS',
+      code: 'TS',
+      color: '#3178c6',
+      summary: 'Strongly typed interfaces, API contracts, and maintainable component props.',
+    },
+    {
+      name: 'React.js',
+      category: 'Frontend',
+      level: 'SPA & Dashboards',
+      code: '⚛',
+      color: '#61dafb',
+      summary: 'Modular reusable UI components, hooks, and interactive CRM/ERP interfaces.',
+    },
+    {
+      name: 'Next.js',
+      category: 'Frontend',
+      level: 'Full-Stack React',
+      code: 'NX',
+      color: '#ffffff',
+      summary: 'Production SSR/SSG applications, dynamic routing, and high-performance web apps.',
+    },
+    {
+      name: 'Redux Toolkit',
+      category: 'Frontend',
+      level: 'State Management',
+      code: 'RTK',
+      color: '#764abc',
+      summary: 'Predictable global state stores, async thunks, and complex dashboard workflows.',
+    },
+    {
+      name: 'Tailwind CSS',
+      category: 'Frontend',
+      level: 'Utility Design',
+      code: 'TW',
+      color: '#38bdf8',
+      summary: 'Rapid responsive UI development with clean custom design tokens.',
+    },
+    {
+      name: 'Bootstrap',
+      category: 'Frontend',
+      level: 'Responsive Grid',
+      code: 'BS',
+      color: '#7952b3',
+      summary: 'Rapid enterprise layouts, form grids, and cross-browser admin templates.',
+    },
+    {
+      name: 'Material UI',
+      category: 'Frontend',
+      level: 'Component Library',
+      code: 'MUI',
+      color: '#007fff',
+      summary: 'Data tables, themed enterprise dashboards, and accessible form controls.',
+    },
+
+    // Backend
+    {
+      name: 'Node.js',
+      category: 'Backend',
+      level: 'Server Runtime',
+      code: 'NODE',
+      color: '#68a063',
+      summary: 'Scalable server-side business logic, authentication, and backend services.',
+    },
+    {
+      name: 'Express.js',
+      category: 'Backend',
+      level: 'API Framework',
+      code: 'EX',
+      color: '#d4d4d8',
+      summary: 'Structured REST routing, middleware pipelines, validation, and error handling.',
+    },
+    {
+      name: 'REST APIs',
+      category: 'Backend',
+      level: 'API Integration',
+      code: 'API',
+      color: '#ff7a33',
+      summary: 'End-to-end API design, third-party integrations, and secure client-server sync.',
+    },
+
+    // Database
+    {
+      name: 'MongoDB',
+      category: 'Database',
+      level: 'NoSQL Database',
+      code: 'MDB',
+      color: '#47a248',
+      summary: 'Schema design, CRUD operations, aggregation queries, and business data modeling.',
+    },
+    {
+      name: 'SQL (Basic)',
+      category: 'Database',
+      level: 'Relational Queries',
+      code: 'SQL',
+      color: '#00758f',
+      summary: 'Relational tables, structured queries, joins, and transactional data handling.',
+    },
+
+    // Tools
+    {
+      name: 'Git',
+      category: 'Tools',
+      level: 'Version Control',
+      code: 'GIT',
+      color: '#f05032',
+      summary: 'Branch management, commit hygiene, conflict resolution, and release tracking.',
+    },
+    {
+      name: 'GitHub',
+      category: 'Tools',
+      level: 'Collaboration',
+      code: 'GH',
+      color: '#e5e7eb',
+      summary: 'Repository management, pull requests, code reviews, and deployment workflows.',
+    },
+  ],
+
+  projects: [
+    {
+      id: 'enterprise-crm-erp',
+      number: '01',
+      title: 'Enterprise CRM & ERP',
+      category: 'CRM & ERP Software',
+      description: 'Interactive admin dashboard & business ops suite',
+      stack: ['React.js', 'Node.js', 'MongoDB'],
+      liveUrl: 'https://example.com/crm-erp',
+      githubUrl: 'https://github.com/amitpatankar-dev/enterprise-crm-erp',
+      accent: '#ff5e14',
+      metrics: '2,480 • active records',
+      previewTheme: 'crm-analytics',
+      highlights: [
+        'End-to-end lead pipeline, invoicing, and role-based admin dashboards',
+        'RESTful API integration with MongoDB aggregation and real-time KPIs',
+        'Responsive UI built with Redux Toolkit and Material UI / Tailwind CSS',
+      ],
+    },
+    {
+      id: 'fintech-ops-portal',
+      number: '02',
+      title: 'FinTech Ops Portal',
+      category: 'Financial Services & SaaS',
+      description: 'Automated client workflows & live status tracking',
+      stack: ['Next.js', 'TypeScript', 'REST APIs'],
+      liveUrl: 'https://example.com/fintech-ops',
+      githubUrl: 'https://github.com/amitpatankar-dev/fintech-ops-portal',
+      accent: '#ffb347',
+      metrics: 'Automated • Real-time',
+      previewTheme: 'ops-chat',
+      highlights: [
+        'TypeScript + Next.js client onboarding and instant approval updates',
+        'Express.js backend services streamlining financial workflow automation',
+        'Clean, maintainable architecture handling high-volume client operations',
+      ],
+    },
+    {
+      id: 'fleet-hrm-hub',
+      number: '03',
+      title: 'Fleet & HRM Hub',
+      category: 'Transportation & HRM',
+      description: 'Multi-industry tracking & workforce management',
+      stack: ['MERN Stack', 'Redux Toolkit', 'SQL'],
+      liveUrl: 'https://example.com/fleet-hrm',
+      githubUrl: 'https://github.com/amitpatankar-dev/fleet-hrm-hub',
+      accent: '#ff4d1a',
+      metrics: 'Multi-Industry • Live',
+      previewTheme: 'fleet-globe',
+      highlights: [
+        'Unified transportation route dispatch and HR attendance management',
+        'Interactive analytics across E-commerce, EdTech, and business portals',
+        'Database handling across MongoDB & SQL with production deployment',
+      ],
+    },
+  ],
+
+  experience: [
+    {
+      id: 'exp-rajyug',
+      company: 'Rajyug Software Solutions',
+      role: 'Full Stack Developer',
+      duration: '1.6 Years • Current Role',
+      location: 'Software Development & IT',
+      responsibilities: [
+        'Handling end-to-end website development, customized CRM and ERP application development, and interactive admin dashboard creation.',
+        'Designing and integrating REST APIs, managing MongoDB & SQL database operations, and overseeing application deployment.',
+        'Collaborating directly with clients to gather requirements, deliver tailored business solutions, and resolve technical issues.',
+      ],
+      technologies: [
+        'React.js',
+        'Next.js',
+        'TypeScript',
+        'Node.js',
+        'Express.js',
+        'MongoDB',
+        'SQL',
+        'REST APIs',
+      ],
+    },
+    {
+      id: 'edu-engineering',
+      company: "Bachelor's Degree in Engineering",
+      role: 'Engineering Graduate • Qualification',
+      duration: 'Academic Foundation',
+      location: 'Software & Computer Foundations',
+      responsibilities: [
+        'Built strong foundations in logical thinking, data structures, relational/NoSQL databases, and full-stack software engineering.',
+        'Applied engineering problem-solving across projects spanning IT, FinTech, E-commerce, Education & E-learning, Photography, HRM, and Transportation.',
+      ],
+      technologies: ['HTML5', 'CSS3', 'JavaScript', 'React.js', 'Git', 'GitHub'],
+    },
+  ],
+
+  socials: {
+    email: 'amit.patankar@devportfolio.in',
+    linkedin: 'https://linkedin.com/in/amit-patankar',
+    github: 'https://github.com/amitpatankar-dev',
+    instagram: 'https://instagram.com/amitpatankar.dev',
+  },
+};
